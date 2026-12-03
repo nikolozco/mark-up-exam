@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  max-width: 1440px;
+  font-family: Arial, sans-serif;
+  margin-inline: auto;
+}
+
+header {
+  min-height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+}
+
+header img {
+  width: 139px;
+  height: 20px;
+}
+
+header ul {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+  font-style: normal;
+  letter-spacing: -0.108px;
+}
+
+header li {
+  display: inline-flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+}
