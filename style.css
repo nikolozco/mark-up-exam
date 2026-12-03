@@ -65,7 +65,6 @@ header li {
   line-height: 64px;
   letter-spacing: -1px;
   margin-left: 784px;
-  margin-top: 150px;
 }
 
 .generation h1 {
@@ -77,6 +76,7 @@ header li {
   line-height: 64px;
   letter-spacing: -1px;
   margin-left: 165px;
+  color: #2d314d;
 }
 .generation p {
   width: 447px;
@@ -87,7 +87,7 @@ header li {
   line-height: 28px;
   letter-spacing: -0.281px;
   padding: 24px;
-  color: #2d314d;
+  color: #9597a5;
   margin-left: 165px;
 }
 
@@ -95,12 +95,8 @@ button {
   width: 163px;
   height: 44px;
   border-radius: 22px;
+  color: #ffffff;
   background: linear-gradient(0deg, #30c88f 0%, #30c88f 100%);
   margin-left: 188px;
   margin-top: 56px;
-}
-
-section div > img {
-  width: 658px;
-  height: 482px;
 }
