@@ -7,89 +7,12 @@
 html {
   scroll-behavior: smooth;
 }
-
 body {
   min-height: 100vh;
   line-height: 1.5;
   font-family: Arial, sans-serif;
-  /* background-color: red; */
   max-width: 1440px;
   margin-inline: auto;
-}
-
-header {
-  min-height: 80px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #fff;
-}
-
-header img {
-  width: 139px;
-  height: 20px;
-}
-
-header ul {
-  font-size: 14px;
-  font-weight: 400;
-  line-height: normal;
-  font-style: normal;
-  letter-spacing: -0.108px;
-}
-
-header li {
-  display: inline-flex;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 30px;
-}
-
-.generation {
-  max-width: 1442px;
-  max-height: 4512px;
-  background-color: #fafafa;
-}
-
-.right {
-  width: 1440px;
-  height: 676px;
-  background-color: aqua;
-}
-
-main img {
-  max-width: 658px;
-  max-height: 482px;
-  font-size: 56px;
-  font-style: italic;
-  font-weight: 400;
-  line-height: 64px;
-  letter-spacing: -1px;
-  margin-left: 784px;
-}
-
-.contant h1 {
-  width: 389px;
-  height: 128px;
-  font-size: 56px;
-  font-style: italic;
-  font-weight: 400;
-  line-height: 64px;
-  letter-spacing: -1px;
-  margin-left: 165px;
-  color: #2d314d;
-}
-.contant p {
-  width: 447px;
-  height: 84px;
-  font-size: 18px;
-  font-style: normal;
-  font-weight: 400px;
-  line-height: 28px;
-  letter-spacing: -0.281px;
-  padding: 24px;
-  color: #9597a5;
-  margin-left: 165px;
 }
 
 button {
