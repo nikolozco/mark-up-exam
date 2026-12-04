@@ -15,16 +15,6 @@ body {
   margin-inline: auto;
 }
 
-button {
-  width: 163px;
-  height: 44px;
-  border-radius: 22px;
-  color: #ffffff;
-  background: linear-gradient(0deg, #30c88f 0%, #30c88f 100%);
-  margin-left: 188px;
-  margin-top: 56px;
-}
-
 header {
   min-height: 80px;
 
@@ -71,8 +61,6 @@ main {
 }
 
 .generation {
-  /* background-color: red; */
-
   display: flex;
   justify-content: center;
   align-items: center;
@@ -129,27 +117,28 @@ main {
 .easybank .contant-2 {
   /* background-color: red; */
 
-  padding: 96px 640px 44px 165px;
+  padding: 96px 640px 165px 444px;
   display: flex;
   gap: 16px;
   flex-direction: column;
 }
 
 .easybank .contant-2 h3 {
-  color: #2d314d;
   font-size: 40px;
+  font-style: normal;
   font-weight: 300;
   line-height: 64px;
   letter-spacing: -0.714px;
+  color: #2d314d;
 }
 
 .easybank .contant-2 p {
   color: #9597a5;
   font-size: 18px;
+  font-style: normal;
   font-weight: 400;
-  line-height: 28px;
   letter-spacing: -0.281px;
-  min-height: 56px;
+  line-height: 28px;
 }
 
 .easybank .card {
